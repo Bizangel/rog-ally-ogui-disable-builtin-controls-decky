@@ -1,8 +1,12 @@
 import asyncio
+import os
 
 
 class Plugin:
     async def disable_controller(self) -> dict[str, str]:
+        environment = os.environ.copy()
+        environment.pop("LD_LIBRARY_PATH", None)
+
         process = await asyncio.create_subprocess_exec(
             "/usr/bin/busctl",
             "call",
@@ -14,6 +18,7 @@ class Plugin:
             "0",
             stdout=asyncio.subprocess.PIPE,
             stderr=asyncio.subprocess.PIPE,
+            env=environment,
         )
         _, stderr = await process.communicate()
 
