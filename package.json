@@ -4,7 +4,7 @@
   "description": "A one-button Decky plugin to disable the Ally virtual controller.",
   "type": "module",
   "scripts": {
-    "build": "rollup -c",
+    "build": "rollup -c && node scripts/package.mjs",
     "watch": "rollup -c -w"
   },
   "devDependencies": {

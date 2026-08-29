@@ -31,4 +31,5 @@ export default definePlugin(() => ({
   name: "Ally Controller Disable",
   titleView: <div className={staticClasses.Title}>Ally Controller</div>,
   content: <Content />,
+  icon: <div>🎮</div>,
 }));
