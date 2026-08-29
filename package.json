@@ -1,0 +1,20 @@
+{
+  "name": "ally-controller-disable",
+  "version": "0.1.0",
+  "description": "A one-button Decky plugin to disable the Ally virtual controller.",
+  "type": "module",
+  "scripts": {
+    "build": "rollup -c",
+    "watch": "rollup -c -w"
+  },
+  "devDependencies": {
+    "@decky/rollup": "^1.0.2",
+    "@decky/ui": "^4.11.0",
+    "@types/react": "19.1.1",
+    "rollup": "^4.53.3",
+    "typescript": "^5.6.2"
+  },
+  "dependencies": {
+    "@decky/api": "^1.1.3"
+  }
+}
