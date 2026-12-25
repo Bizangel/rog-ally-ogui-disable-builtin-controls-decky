@@ -1,0 +1,5 @@
+[settings]
+minimum_release_age = "14d"
+
+[tools]
+node = "lts"
