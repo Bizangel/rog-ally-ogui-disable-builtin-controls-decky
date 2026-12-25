@@ -1,5 +1,5 @@
 {
-  "name": "Ally Controller Disable",
+  "name": "Ally Controller Toggle",
   "author": "Local",
   "flags": ["root"],
   "api_version": 1

@@ -1,7 +1,7 @@
 {
   "name": "ally-controller-disable",
   "version": "0.1.0",
-  "description": "A one-button Decky plugin to disable the Ally virtual controller.",
+  "description": "A Decky toggle for the built-in controller on the original ROG Ally (RC71L).",
   "type": "module",
   "scripts": {
     "build": "rollup -c && node scripts/package.mjs",
